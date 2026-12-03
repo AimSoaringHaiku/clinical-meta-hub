@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "_comment": "公開用。各リポジトリの概要・進捗・公開URLのみ。非公開リポジトリはdigestと進捗だけを載せる。digestは120字以内。",
-  "updated_at": "2026-10-26",
+  "updated_at": "2026-12-03",
   "meta_repo": {
     "name": "clinical-meta-hub",
     "public_url": "https://aimsoaringhaiku.github.io/clinical-meta-hub/"
@@ -10,11 +10,14 @@
     {
       "id": "clinical-knowledge-portal",
       "visibility": "private",
-      "role": "臨床ナレッジの一次整理",
-      "digest": "臨床注意ティア表・建前×本音ギャップ事例・PMDA/病院DI/吸入/検査等のリンク集を整理し、本ハブの公開ページを生成している。",
+      "role": "調査・確認の受付窓口（受付・棚卸し・仕分け・確認の台帳、出典カード）",
+      "digest": "依頼を受け付け、4次情報を棚卸しし、1次資料で確認して台帳に記録。確認済みだけ公開。すべて薬剤師の確認前。",
       "status": "active",
-      "progress": { "percent": 30, "phase": "ロードマップ策定済・換算値マスタ着手前" },
-      "last_updated": "2026-10-26",
+      "progress": {
+        "percent": null,
+        "phase": "受付〜確認の運用中。薬局業務の根拠の確認・まとめを進行中"
+      },
+      "last_updated": "2026-12-03",
       "public_url": "https://aimsoaringhaiku.github.io/clinical-meta-hub/"
     },
     {
